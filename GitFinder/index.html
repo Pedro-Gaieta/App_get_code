@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr" data-theme="dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GAYETA user API-GIT</title>
+    <link rel="shortcut icon" href="favicon.svg" type="image/x-icon">
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Material+Symbols+Rounded:opsz,wght,FILL,GRAD@24,400,1,0" />
+    <script src="assets/js/theme.js"></script>
+</head>
+
+<body>
+    <a href="#main" class="skip-to-contect">
+    Ir para Perfil
+    </a>
+    
+    <header class="header" data-header>
+        <div class="conteiner">
+
+            <a href="#" class="logo">
+                <span class="text-primary">Get-</span>CODE
+            </a>
+
+
+            <div class="header-search">
+                <button class="icon-btn search-toggler" aria-controls="searchBox" arial-expadend="false"
+                    aria-label="Toggler search" data-search-toggler>
+                    <span class="material-symbols-rounded search-icon" aria-hidden="true">search</span>
+                    <span class="material-symbols-rounded close-icon" aria-hidden="true">arrow_back</span>
+                </button>
+
+                <div class="search-box" id="searchBox">
+
+                  <span class="material-symbols-rounded leading-icon" aria-hidden="false">search</span>
+                    <input type="search" name="search" class="search-field label-1" aria-label="search github"
+                        placeholder="Search username*" data-search-field>
+
+                    <button class="search-btn" aria-label="search submit" data-search-submit>
+                        <span class="material-symbols-rounded" aria-hidden="true">search</span>
+
+                        <span class="label-1">Busca</span>
+                    </button>
+                </div>
+            </div>
+
+            <button class="icon-btn  theme-btn" z="true"
+            aria-label="Toggler dark and light theme"
+                data-theme-btn>
+                <span class="material-symbols-rounded sun-icon"
+                aria-hidden="true">light_mode</span>
+
+                <span class="material-symbols-rounded moon-icon"
+                aria-hidden="true">dark_mode</span>
+
+            </button>
+
+        </div>
+    </header>
+
+    <main class="main" id="main">
+        <div class="conteiner">
+
+            <section class="profile" data-profile-card></section>
+
+            <section class="tab-conteiner">
+                <!--tabela dos repositorios API-->
+                <div class="tab-list" aria-label="Tab navigation" role="tablist">
+                    <button class="tab-btn" aria-selected="true" 
+                    aria-controls="panel-1" role="tab" 
+                    id="tab-1" tabindex="0" data-tab-btn>Repositorios</button>
+
+
+                      <button class="tab-btn" aria-selected="false" 
+                    aria-controls="panel-2" role="tab" 
+                    id="tab-2" tabindex="-1" data-tab-btn  data-forked-tab-btn>Forked</button>
+
+                    <button class="tab-btn" aria-selected="false" 
+                    aria-controls="panel-3" role="tab" 
+                    id="tab-3" tabindex="-1" data-tab-btn  data-follower-tab-btn>Followers</button>
+
+                    <button class="tab-btn" aria-selected="false" 
+                    aria-controls="panel-4" role="tab" 
+                    id="tab-4" tabindex="-1" data-tab-btn  data-following-tab-btn>Following</button>
+
+                </div>
+                <!--tabela dos repositorios API-->
+
+                <div class="tab-panel" id="panel-1" role="tabpanel" aria-labelledby="tab-1" tabindex="0" data-tab-panel data-repo-panel>
+                    
+                </div>
+
+
+                 <!--conteudo dos repositorios API-->
+                <div class="tab-panel" id="panel-2" role="tabpanel" aria-labelledby="tab-2" tabindex="0" data-tab-panel data-forked-panel>
+                </div>
+
+
+                
+                <div class="tab-panel" id="panel-3" role="tabpanel" aria-labelledby="tab-3" tabindex="0" data-tab-panel data-follower-panel  hidden>
+                </div>
+
+
+                
+                <div class="tab-panel" id="panel-4" role="tabpanel" aria-labelledby="tab-4" tabindex="0" data-tab-panel data-following-panel hidden>
+                </div>
+            </section>
+
+            <section class="error" data-error>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer conteiner">
+        <div class="copyrigth">&copy; 2025 PedroGaieta</div>
+    </footer>
+
+</body>
+ <script type="module" src="assets/js/app.js"></script>
+</html>
